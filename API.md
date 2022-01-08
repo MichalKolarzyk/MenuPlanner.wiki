@@ -1,4 +1,4 @@
-## Ustawienia bazy danych:
+## Ustawienia bazy danych
 1. Pobierz z GitHub Release MenuPlanner.db.bak.
 2. Uruchom Microsoft Server Management Studio.
 3. Naciśnij prawym przyciskiem myszy na Database (drzewko po lewej stronie) i naciśnij "Restore Database...".
@@ -13,6 +13,6 @@
 2. Wypakuj plik do folderu
 3. Uruchom plik MenuPlanner.API.exe
 
-## Swagger:
+## Swagger
 1. Uruchom API
 2. Uruchom w przeglądarce https://localhost:5001/swagger/index.html 
