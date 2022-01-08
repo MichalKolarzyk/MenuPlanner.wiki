@@ -11,7 +11,9 @@
 ## Uruchomienie API
 1. Pobierz z Github Release MenuPlanner.API
 2. Wypakuj plik do folderu
-3. Uruchom plik MenuPlanner.API.exe
+3. Otwórz plik appsettings.json
+4. DefaultConnection zamień nazwę servera na nazwę twojego laptopa. (Nazwa laptopa: Naciśnij start -> wpisz "System" -> znajdź nazwę systemu)
+5. Uruchom plik MenuPlanner.API.exe
 
 ## Swagger
 1. Uruchom API
