@@ -8,5 +8,11 @@
 7. Naciśnij Ok.
 8. Naciśnij Ok.
 
+## Uruchomienie API
+1. Pobierz z Github Release MenuPlanner.API
+2. Wypakuj plik do folderu
+3. Uruchom plik MenuPlanner.API.exe
+
 ## Swagger:
-https://localhost:5001/swagger/index.html 
+1. Uruchom API
+2. Uruchom w przeglądarce https://localhost:5001/swagger/index.html 
